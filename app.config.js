@@ -10,7 +10,7 @@ module.exports = {
     name: "Al-Ihsan Zakat & Charity App",
     slug: "alihsan-mobile",
     owner: "alihsan2025s-organization",
-    version: "1.0.6",
+    version: "1.0.7",
     orientation: "portrait",
     icon: "./assets/app-icon.png",
     userInterfaceStyle: "light",
@@ -20,7 +20,7 @@ module.exports = {
     },
     assetBundlePatterns: ["**/*"],
     ios: {
-      buildNumber: "6",
+      buildNumber: "7",
       supportsTablet: true,
       bundleIdentifier: "org.alihsan.mobile",
       usesAppleSignIn: true,
@@ -36,7 +36,7 @@ module.exports = {
       },
     },
     android: {
-      versionCode: 2,
+      versionCode: 3,
       googleServicesFile: "./google-services.json",
       adaptiveIcon: {
         backgroundColor: "#264B8B",
